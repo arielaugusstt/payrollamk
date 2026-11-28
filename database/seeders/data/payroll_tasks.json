@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "task_type": "INSENTIF",
+        "title": "Payroll Insentif November 2026",
+        "period_month": 11,
+        "period_year": 2026,
+        "period_label": "November 2026",
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-31",
+        "status": "FINISHED",
+        "twin_outlet_mode": "full",
+        "notes": null,
+        "finished_at": "2026-11-18 04:15:02",
+        "created_at": "2026-11-18 04:10:04",
+        "updated_at": "2026-11-18 04:15:02"
+    },
+    {
+        "id": 2,
+        "task_type": "SALARY",
+        "title": "Payroll Salary November 2026",
+        "period_month": 11,
+        "period_year": 2026,
+        "period_label": "November 2026",
+        "start_date": "2026-09-21",
+        "end_date": "2026-10-20",
+        "status": "FINISHED",
+        "twin_outlet_mode": "full",
+        "notes": null,
+        "finished_at": "2026-11-18 04:18:26",
+        "created_at": "2026-11-18 04:15:19",
+        "updated_at": "2026-11-18 04:18:26"
+    }
+]

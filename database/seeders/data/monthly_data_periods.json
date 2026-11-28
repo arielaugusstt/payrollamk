@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "year": 2026,
+        "month": 11,
+        "has_presensi": 0,
+        "has_omzet": 0,
+        "presensi_uploaded_at": null,
+        "omzet_uploaded_at": null,
+        "presensi_filename": null,
+        "omzet_filename": null,
+        "created_at": "2026-11-18 04:05:53",
+        "updated_at": "2026-11-18 04:05:53"
+    },
+    {
+        "id": 2,
+        "year": 2026,
+        "month": 10,
+        "has_presensi": 1,
+        "has_omzet": 1,
+        "presensi_uploaded_at": "2026-11-18 04:09:44",
+        "omzet_uploaded_at": "2026-11-18 04:09:50",
+        "presensi_filename": "pres okt.xlsx",
+        "omzet_filename": "oms okt.xlsx",
+        "created_at": "2026-11-18 04:05:56",
+        "updated_at": "2026-11-18 04:09:50"
+    },
+    {
+        "id": 3,
+        "year": 2026,
+        "month": 9,
+        "has_presensi": 1,
+        "has_omzet": 1,
+        "presensi_uploaded_at": "2026-11-18 04:09:19",
+        "omzet_uploaded_at": "2026-11-18 04:09:32",
+        "presensi_filename": "pres sep.xlsx",
+        "omzet_filename": "oms sep.xlsx",
+        "created_at": "2026-11-18 04:09:10",
+        "updated_at": "2026-11-18 04:09:32"
+    }
+]

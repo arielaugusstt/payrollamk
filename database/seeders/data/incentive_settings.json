@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "threshold_amount": "5000000.00",
+        "tier_1_rate_above_threshold": "1.25",
+        "tier_2_rate_remaining": "2.50",
+        "below_threshold_flat_rate": "2.50",
+        "created_at": "2026-11-16 04:24:03",
+        "updated_at": "2026-11-16 04:24:03"
+    }
+]

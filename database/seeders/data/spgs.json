@@ -1,0 +1,232 @@
+[
+    {
+        "id": 1,
+        "spg_name": "PITRI",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"pitri\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 2,
+        "spg_name": "FITRI",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"fitri\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 3,
+        "spg_name": "MEGA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"mega\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 4,
+        "spg_name": "MEGHA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"megha\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 5,
+        "spg_name": "DWI",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"dwi\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 6,
+        "spg_name": "DWIE",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"dwie\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 7,
+        "spg_name": "JIHAN",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"jihan\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 8,
+        "spg_name": "TRI",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"tri\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 9,
+        "spg_name": "YANI",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"yani\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 10,
+        "spg_name": "TINA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"tina\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 11,
+        "spg_name": "ZILDA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"zilda\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 12,
+        "spg_name": "NADILA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"nadila\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 13,
+        "spg_name": "WAHYU",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"wahyu\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 14,
+        "spg_name": "DINNI",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"dinni\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 15,
+        "spg_name": "LINA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"lina\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 16,
+        "spg_name": "UMAR",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"umar\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 17,
+        "spg_name": "SHELA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"shela\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 18,
+        "spg_name": "IDA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"ida\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 19,
+        "spg_name": "IIN",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"iin\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 20,
+        "spg_name": "NANA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"nana\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 21,
+        "spg_name": "NOFITA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"nofita\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 22,
+        "spg_name": "KARTIKA",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"kartika\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 23,
+        "spg_name": "PUJI",
+        "default_outlet_id": null,
+        "assigned_outlet_id": null,
+        "is_active": 1,
+        "aliases": "[\"puji\"]",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    }
+]

@@ -1,0 +1,198 @@
+[
+    {
+        "id": 1,
+        "outlet_id": 24,
+        "alias": "SUNCITY",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 2,
+        "outlet_id": 24,
+        "alias": "suncity",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 3,
+        "outlet_id": 32,
+        "alias": "GRANDCITY",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 4,
+        "outlet_id": 32,
+        "alias": "grandcity",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 5,
+        "outlet_id": 32,
+        "alias": "gc",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 6,
+        "outlet_id": 33,
+        "alias": "ELTA",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 7,
+        "outlet_id": 33,
+        "alias": "delta",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 8,
+        "outlet_id": 33,
+        "alias": "Delta",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 9,
+        "outlet_id": 21,
+        "alias": "lip",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 10,
+        "outlet_id": 21,
+        "alias": "lippo",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 11,
+        "outlet_id": 21,
+        "alias": "Lippo",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 12,
+        "outlet_id": 28,
+        "alias": "WT",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 13,
+        "outlet_id": 28,
+        "alias": "wtc",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 14,
+        "outlet_id": 26,
+        "alias": "KA",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 15,
+        "outlet_id": 26,
+        "alias": "kaza",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 16,
+        "outlet_id": 27,
+        "alias": "GIANT",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 17,
+        "outlet_id": 27,
+        "alias": "giant",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 18,
+        "outlet_id": 29,
+        "alias": "CIPUTRA",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 19,
+        "outlet_id": 29,
+        "alias": "ciputra",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 20,
+        "outlet_id": 30,
+        "alias": "ptc",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 21,
+        "outlet_id": 17,
+        "alias": "bg-ll",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 22,
+        "outlet_id": 18,
+        "alias": "bg-l2",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 23,
+        "outlet_id": 19,
+        "alias": "bg-lg",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 24,
+        "outlet_id": 20,
+        "alias": "bg-gl",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 25,
+        "outlet_id": 22,
+        "alias": "CITO",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 26,
+        "outlet_id": 22,
+        "alias": "cito",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 27,
+        "outlet_id": 25,
+        "alias": "MARINA",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    },
+    {
+        "id": 28,
+        "outlet_id": 25,
+        "alias": "marina",
+        "created_at": "2026-11-18 04:05:28",
+        "updated_at": "2026-11-18 04:05:28"
+    }
+]

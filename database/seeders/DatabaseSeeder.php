@@ -29,6 +29,12 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        // If full exported local dataset exists, import all tables directly
+        if (file_exists(database_path('seeders/data/monthly_data_periods.json'))) {
+            $this->call(ImportLocalDataSeeder::class);
+            return;
+        }
+
         // 1. Admin & Superadmin Users
         User::firstOrCreate(
             ['email' => 'admin@payroll.local'],
