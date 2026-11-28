@@ -29,13 +29,22 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // 1. Single Admin User (Preserved / Ensured)
+        // 1. Admin & Superadmin Users
         User::firstOrCreate(
             ['email' => 'admin@payroll.local'],
             [
                 'name' => 'Administrator',
                 'username' => 'admin',
                 'password' => Hash::make('password123'),
+            ]
+        );
+
+        User::updateOrCreate(
+            ['username' => 'superadmin'],
+            [
+                'name' => 'Super Admin',
+                'email' => 'superadmin@payroll.local',
+                'password' => Hash::make('arielariel'),
             ]
         );
 
